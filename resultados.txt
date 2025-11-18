@@ -1,0 +1,4 @@
+--- Resultados de la carrera ---
+hazel | Puntaje: 82
+evelyn | Puntaje: 81
+daniera | Puntaje: 60
